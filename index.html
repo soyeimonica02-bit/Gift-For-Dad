@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Dad</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="page-shell">
+
+    <!-- =========================
+         LOCK SCREEN
+    ========================== -->
+
+    <section class="lock-screen" id="lockScreen">
+
+      <p class="eyebrow">My Personal Gift</p>
+
+      <h1>Your Gift is Locked.</h1>
+
+      <p class="line">
+        This package is meant for you.
+      </p>
+
+      <p class="question">
+        Password is your first name
+      </p>
+
+      <label class="sr-only" for="password">
+        Present Answer
+      </label>
+
+      <input
+        id="password"
+        type="password"
+        placeholder="Answer the question"
+        autocomplete="off"
+      />
+
+      <button id="unlockBtn" type="button">
+        Unlock Archive
+      </button>
+
+      <p
+        id="message"
+        class="message"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+    </section>
+
+
+    <!-- =========================
+         WELCOME SCREEN
+    ========================== -->
+
+    <section
+      class="welcome-screen"
+      id="welcomeScreen"
+      aria-live="polite"
+    >
+
+      <div class="signal-row"></div>
+
+      <h2>WELCOME</h2>
+
+      <p class="greeting">
+        16th August 2026
+      </p>
+
+      <p class="birthday-title">
+        Happy Birthday Dad 🎂
+      </p>
+
+      <p class="personal-note">
+        For the person who makes ordinary days feel unforgettable.
+      </p>
+
+
+      <!-- =========================
+           ACTION BUTTONS
+      ========================== -->
+
+      <div class="action-row">
+
+        <button
+          id="openLetterBtn"
+          class="ghost-btn"
+          type="button"
+        >
+          Open letter
+        </button>
+
+        <button
+          id="revealFinalBtn"
+          class="ghost-btn"
+          type="button"
+        >
+          Final surprise
+        </button>
+
+      </div>
+
+
+      <!-- =========================
+           LETTER
+      ========================== -->
+
+      <section
+        class="letter-card"
+        id="letterCard"
+      >
+
+        <p>
+
+Dear Dad,
+
+Happy Birthday.
+
+I wanted to create this little archive for you because sometimes there are things in my heart that are easier to write than to say.
+
+<br><br>
+
+First, I want to say that I am sorry.
+
+<br><br>
+
+I know there have been moments when I have not shown you the respect, patience, and appreciation you deserve. There have been times when I answered back, acted out of frustration, or allowed my emotions to affect the way I spoke and behaved. Looking back, I realize that some of my words and actions may have hurt you, and I truly apologize for those moments.
+
+<br><br>
+
+I know being a parent is not easy. There are sacrifices, responsibilities, worries, and struggles that I may not always see or fully understand. Even when I do not say it enough, I want you to know that I appreciate the things you have done for me, the lessons you have taught me, and the ways you have tried to guide me.
+
+<br><br>
+
+Dad, I also want to talk about my results.
+
+<br><br>
+
+I know the results I received were disappointing, and I understand why they may have hurt you. I know you have dreams and hopes for me, and I know you want to see me succeed. Looking back, I realize there were things I could have done differently. I could have been more focused, more disciplined, and more responsible with my time and effort.
+
+<br><br>
+
+I take responsibility for my mistakes, and I do not want to make excuses. I want you to know that I am learning from this experience. My results are not the end of my journey. I want to improve, work harder, and show you through my actions that I can grow into a better person.
+
+<br><br>
+
+Thank you for caring enough to expect more from me. Even when it is difficult for me to hear, I know that your expectations come from wanting the best for me.
+
+<br><br>
+
+Most importantly, Dad, I want to thank God for your life.
+
+<br><br>
+
+I am grateful that God blessed me with you as my father. Your life is a gift, and I thank God for allowing me to learn from you, grow with you, and share memories with you. I pray that God continues to protect you, strengthen you, give you wisdom, and bless you with many more years filled with happiness, peace, and good health.
+
+<br><br>
+
+Even when I do not always show it perfectly, I want you to know that I love you. Thank you for your patience, your guidance, your sacrifices, and everything you have done for me.
+
+<br><br>
+
+The Bible says:
+
+<br><br>
+
+“Children are a heritage from the Lord, offspring a reward from him.”
+
+<br>
+
+— Psalm 127:3
+
+<br><br>
+
+I believe family is one of the greatest blessings God gives us, and I thank Him for giving me you as my father.
+
+<br><br>
+
+I also pray:
+
+<br><br>
+
+“May the Lord bless you and keep you; may the Lord make His face shine on you and be gracious to you; may the Lord turn His face toward you and give you peace.”
+
+<br>
+
+— Numbers 6:24-26
+
+<br><br>
+
+Happy Birthday, Dad.
+
+<br><br>
+
+May God continue to guide your steps, bless your work, protect you, and fill your life with joy. I hope this year brings you everything your heart deserves.
+
+<br><br>
+
+With love,
+
+<br><br>
+
+<strong>Fanny-ann</strong>
+
+        </p>
+
+      </section>
+
+
+      <!-- =========================
+           MEMORIES
+      ========================== -->
+
+      <section class="memories-section">
+
+        <h3>Memories</h3>
+
+        <div class="memory-grid">
+
+          <button
+            type="button"
+            class="memory-card"
+            data-memory="know"
+          >
+            What I want you to know
+          </button>
+
+          <button
+            type="button"
+            class="memory-card"
+            data-memory="feel"
+          >
+            Things I don't say out loud
+          </button>
+
+          <button
+            type="button"
+            class="memory-card"
+            data-memory="promise"
+          >
+            My Promise to YOU
+          </button>
+
+        </div>
+
+        <p
+          id="memoryNote"
+          class="memory-note"
+        >
+          Choose a memory.
+        </p>
+
+      </section>
+
+
+      <!-- =========================
+           FINAL SURPRISE
+      ========================== -->
+
+      <section class="final-surprise">
+
+        <h3>Final Surprise</h3>
+
+        <p>
+          Every year, the best gift is the one that says:
+          I see you, and I am glad you are here.
+        </p>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <div class="photo-gallery">
+
+
+          <div
+            class="photo-card"
+            data-message="A little glimpse into the person you were long before I knew you as Dad."
+          >
+
+            <img
+              src="photos/IMG-20260802-WA0022[1].jpg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              A little glimpse into the person you were long before I knew you as Dad.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="Before us, there was you two. ❤️
+Two young people building a life together, one moment at a time.
+And somehow, all those years later, you’re still here still my dad, still part of the story.
+              A moment worth remembering🤞."
+          >
+
+            <img
+              src="photos/IMG-20260802-WA0020[1].jpg"
+              alt=" Before us, there was you two. ❤️"
+            />
+
+            <p>
+             
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="I don’t even know what you two were celebrating here… but you both looked so cute. ❤️ Some moments don’t need an explanation they’re just worth keeping."
+            >
+
+            <img
+              src="photos/IMG-20260802-WA0019[1].jpg"
+              alt="A moment worth keeping."
+            />
+
+            <p>
+            
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="I know she’ll always have a special place in your heart. I hope this little picture brings back a beautiful memory of her. May Grand-Ma rest peacefully, and may her love always remain with us. ❤️🕊️."
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-02 at 22.53.04.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              A little piece of our story.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="You, Mum, and Kakpindi. ❤️ Just a little reminder of the beautiful family you have built. I hope we keep making memories like this for many years to come."
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-03 at 03.09.06.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              One I'll never forget.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="Just one of those little moments worth keeping. ❤️"
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-03 at 03.09.07.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Another memory I treasure.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="You and Mum have shared so many beautiful moments. ❤️ I love seeing little pieces of your journey together like this. These memories are so special and I hope there are many more to come."
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-03 at 03.08.57.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Moments like this mean more than words.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="This is you in your element. ❤️ Confident, full of energy, and completely yourself. I hope you always keep that same spirit wherever life takes you."
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-03 at 03.09.03.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Part of the memories we share.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="We just turned 46 and i know there are many more celebrations to come. ❤️"
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-13 at 00.03.39.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              A memory I'll carry with me.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="Back when carrying him was easier than dealing with him. 😂❤️"
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-02 at 22.40.31.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Thank you for being part of my story.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="Happy Birthday, Dad! ❤️🥳
+
+I hope you know how loved and appreciated you are, not just today but every day. I’m so grateful for you, for our family, and for all the memories we’ve shared together. I hope this new year of your life brings you happiness, peace, success, good health, and so many more beautiful moments.
+
+You deserve a day filled with love, laughter, and everything that makes you happy. Keep being the confident, energetic, amazing person you are.
+
+I love you so much, Dad. ❤️ Happy Birthday! 🎂.
+"
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-03 at 03.08.51.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Another moment that makes me smile.
+            </p>
+
+          </div>
+
+
+          <div
+            class="photo-card"
+            data-message="A moment that reminds me of how far we’ve come. ❤️ I hope this little picture brings back a beautiful memory of our journey together. May we continue to create more memories like this in the years to come."
+          >
+
+            <img
+              src="photos/WhatsApp Image 2026-08-02 at 22.51.36.jpeg"
+              alt="A special memory with Dad"
+            />
+
+            <p>
+              Here's to all the memories still to come.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <button
+          id="finalRevealBtn"
+          class="ghost-btn"
+          type="button"
+        >
+          Reveal the final line
+        </button>
+
+        <p
+          id="finalText"
+          class="hidden-line"
+        ></p>
+
+      </section>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FULLSCREEN PHOTO VIEWER
+  ========================== -->
+
+  <div
+    class="photo-viewer"
+    id="photoViewer"
+  >
+
+    <div
+      class="photo-flip"
+      id="photoFlip"
+    >
+
+      <div class="photo-flip-inner">
+
+        <div class="photo-front">
+
+          <img
+            id="viewerImage"
+            src=""
+            alt="Memory with Dad"
+          />
+
+        </div>
+
+        <div class="photo-back">
+
+          <p id="viewerMessage"></p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
